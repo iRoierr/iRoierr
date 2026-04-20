@@ -8,6 +8,6 @@ $${\color{#6A3436}\text{ 𝗍𝘢𝗄en 𖹭. }}$$
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-$${\color{#6A3436}\text{ㅤㅤ𝘔E𝖤 𝖭 𝘏𝘌ER ♡♡}}$$
-$${\color{#C55B44}\text{ ㅤㅤㅤㅤㅤㅤ𝘏𝖨I 𝖡AB𝖤   ♡}}$$ 
+$${\color{#6A3436}\text{ㅤㅤㅤㅤㅤ𝘔E𝖤 𝖭 𝘏𝘌ER ♡♡}}$$
+$${\color{#C55B44}\text{ ㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝘏𝖨I 𝖡AB𝖤   ♡}}$$ 
 [@5poke](https://github.com/5poke) 
