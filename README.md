@@ -11,4 +11,4 @@ $${\color{#6A3436}\text{ 𝗍𝘢𝗄en 𖹭. }}$$
 $${\color{#6A3436}\text{ㅤㅤㅤㅤㅤ𝘔E𝖤 𝖭 𝘏𝘌ER ♡♡}}$$
 $${\color{#C55B44}\text{ ㅤㅤㅤㅤㅤㅤㅤㅤ𝘏𝖨I 𝖡AB𝖤   ♡}}$$ 
 [@5poke](https://github.com/5poke) 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="20" height="20" alt="1000010398" src="https://github.com/user-attachments/assets/45bfd44e-ac40-4f6f-bc3e-626e0710da77" />
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="20" height="20" alt="1000010398" src="https://github.com/user-attachments/assets/45bfd44e-ac40-4f6f-bc3e-626e0710da77" />
