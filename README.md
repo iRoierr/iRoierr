@@ -1,16 +1,13 @@
-## Hi there 👋
+$${\color{#46658A}\text{⠀𝘳𝗈ie𝗋 ᵒʳ 𝘯𝖺t }}$$
+$${\color{#C55B44}\text{  𝘩e ⑅ 𝘩i𝗆  }}$$
+$${\color{#6A3436}\text{ 𝗍𝘢𝗄en 𖹭. }}$$
 
-<!--
-**iRoierr/iRoierr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="735" height="623" alt="1000010424" src="https://github.com/user-attachments/assets/4f87a206-e7e3-4de1-a81e-c34b929053b0" />
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$${\color{#6A3436}\text{ㅤㅤ𝘔E𝖤 𝖭 𝘏𝘌ER ♡♡}}$$
+$${\color{#C55B44}\text{ ㅤㅤㅤㅤㅤㅤ𝘏𝖨I 𝖡AB𝖤   ♡}}$$ 
+[@5poke](https://github.com/5poke) 
